@@ -19,7 +19,7 @@ On your phone only. There are no accounts and no game server, so progress does n
 
 <details markdown="1"><summary>Why are there ads, and how do I change my choice?</summary>
 
-Ads keep Mosaic Blocks free. Some you choose to watch for a free tool, to keep going, or to double a Daily Reward; others appear between some games. Where the law requires it, a Google consent form asks about ads when you first open the game. Change your answer any time in the game under **Settings, Privacy options** (the row shows only where it applies). See the [privacy policy]({{ '/privacy/' | relative_url }}).
+Ads support the game. Some you choose to watch for a tool, to keep going, or to double a Daily Reward; others appear between some games. Where the law requires it, a Google consent form asks about ads when you first open the game. Change your answer any time in the game under **Settings, Privacy options** (the row shows only where it applies). See the [privacy policy]({{ '/privacy/' | relative_url }}).
 
 </details>
 
