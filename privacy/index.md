@@ -10,7 +10,7 @@ description: Privacy policy for the Mosaic Blocks mobile game, in English and Ar
 # Mosaic Blocks privacy policy
 Effective {{ site.effective_date_en }}
 
-Mosaic Blocks on Android and iOS is published by WASP TECH SOLUTION INFORMATION TECHNOLOGY LLC, trading as WASP Tech Solution ([wasp.ae](https://wasp.ae)). In this policy "we" means WASP Tech Solution, and "the app" means Mosaic Blocks. WASP Tech Solution is the controller of any personal data described here.
+Mosaic Blocks on Android and iOS is published by WASP TECH SOLUTIONS INFORMATION TECHNOLOGY L.L.C, trading as WASP Tech Solution ([wasp.ae](https://wasp.ae)). In this policy "we" means WASP Tech Solution, and "the app" means Mosaic Blocks. WASP Tech Solution is the controller of any personal data described here.
 
 ## The short version
 The app has no accounts and no server of ours, and we do not collect personal data ourselves. Your progress stays on your phone. The ads in the game are provided by Google AdMob (Google Mobile Ads), which collects some data as described below.
@@ -59,7 +59,7 @@ Questions about privacy, or a request about your data: WASP Tech Solution, [wasp
 # سياسة الخصوصية في فسيفساء
 سارية من {{ site.effective_date_ar }}
 
-تنشر لعبة فسيفساء على أندرويد وآيفون شركة WASP TECH SOLUTION INFORMATION TECHNOLOGY LLC، وتعمل باسم WASP Tech Solution ([wasp.ae](https://wasp.ae)). المقصود بـ«نحن» في هذه السياسة هو WASP Tech Solution، وبـ«التطبيق» لعبة فسيفساء. وWASP Tech Solution هي المسؤولة عن معالجة أي بيانات شخصية مذكورة هنا.
+تنشر لعبة فسيفساء على أندرويد وآيفون شركة WASP TECH SOLUTIONS INFORMATION TECHNOLOGY L.L.C، وتعمل باسم WASP Tech Solution ([wasp.ae](https://wasp.ae)). المقصود بـ«نحن» في هذه السياسة هو WASP Tech Solution، وبـ«التطبيق» لعبة فسيفساء. وWASP Tech Solution هي المسؤولة عن معالجة أي بيانات شخصية مذكورة هنا.
 
 ## باختصار
 لا حسابات في التطبيق ولا خادم لنا، ولا نجمع بيانات شخصية بأنفسنا. يبقى تقدّمك على هاتفك. أما الإعلانات في اللعبة فتقدّمها Google AdMob (إعلانات Google للجوّال)، وهي تجمع بعض البيانات كما يلي.
